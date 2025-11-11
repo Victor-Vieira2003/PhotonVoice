@@ -1,4 +1,0 @@
-repository "PhotonVoice/PhotonVoice@4673819243331@cloud"
-  path "/"
-    br "/main"
-    co "/main"
